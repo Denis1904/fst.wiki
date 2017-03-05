@@ -4,6 +4,8 @@ First steps:
 2. Install [p4merge](https://www.perforce.com/product/components/perforce-visual-merge-and-diff-tools)
 3. Optional: install notepad++
 
+[ProGit eBook](https://git-scm.com/book/de/v1)
+
 Imprtant GitBash commands:
 
 $ git config --global user.name "your name"
