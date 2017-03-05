@@ -28,8 +28,7 @@ $ git show -> shows the details of the current banch
 
 $ git checkout -- file.name -> cancel ALL changes have been don after the last commit
 
-$ git clone "your HTTPS/SSH path" -> clone GitHub repo to local one 
-
+$ git clone "your HTTPS/SSH path" -> clone GitHub repo to local one OR $ git clone git@github.com:Denis1904/demo_web.git    web -> here the addition "web" means the new local folder
 
 denis: to be continued...
 
